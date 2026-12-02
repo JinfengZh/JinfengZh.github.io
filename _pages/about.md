@@ -18,7 +18,7 @@ My research interests are rooted in **artificial intelligence**, with a focus on
 
 ## News
 
-- **Dec 2026** — Our BayesXAI project, “Bayesian state estimation in high-dimensional systems using machine learning and generative models,” received funding from Alliance Paris Lumières under its 2027 Research Call. The project is funded for two years at €10,984 per year.
+- **Dec 2026** — Our BayesXAI project, co-applied with [Rui Min](https://www.linkedin.com/in/rui-min-9086a9139/), received funding from Alliance Paris Lumières under its 2027 Research Call. The project is funded for two years at €10,984 per year.
 - **Nov 2026** — Awarded €6,000 in research funding from LIASD.
 - **Sep 2026** — Continued my collaboration with CEREMADE, using data provided by Euronext to study trading strategies.
 - **Jul 2026** — Our HyperDec research project was awarded €672,000 in funding from the French National Research Agency (ANR) for four years. The project is scheduled to begin in March 2027.
